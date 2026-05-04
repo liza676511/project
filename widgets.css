@@ -1,0 +1,436 @@
+/* Общие стили для таблицы виджетов */
+.widgets-table {
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+    border: 1px solid #e9ecef;
+}
+
+.widgets-table table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 900px;
+    table-layout: fixed;
+}
+
+.widgets-table th,
+.widgets-table td {
+    padding: 12px 10px;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: top;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    font-size: 14px;
+}
+
+.widgets-table th {
+    background: #f5f7fa;
+    font-weight: 600;
+    border-bottom: 2px solid #dce2e8;
+    font-size: 15px;
+}
+
+/* Ширина столбцов */
+.widgets-table th:nth-child(1),
+.widgets-table td:nth-child(1) {
+    width: 60px;
+    text-align: center;
+}
+
+.widgets-table th:nth-child(2),
+.widgets-table td:nth-child(2) {
+    width: 15%;
+}
+
+.widgets-table th:nth-child(3),
+.widgets-table td:nth-child(3) {
+    width: 35%;
+}
+
+.widgets-table th:nth-child(4),
+.widgets-table td:nth-child(4) {
+    width: 85px;
+    text-align: center;
+}
+
+.widgets-table th:nth-child(5),
+.widgets-table td:nth-child(5) {
+    width: 70px;
+    text-align: center;
+}
+
+.widgets-table th:nth-child(6),
+.widgets-table td:nth-child(6) {
+    width: 200px;
+    text-align: center;
+}
+
+/* Филиалы — перенос строк */
+.branches-cell {
+    line-height: 1.5;
+    word-break: break-word;
+    white-space: normal;
+    font-size: 13px;
+}
+
+/* КНОПКИ ДЕЙСТВИЙ - горизонтальное расположение */
+.btn-edit,
+.btn-delete {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    white-space: nowrap;
+    transition: 0.2s;
+    font-weight: 500;
+    display: inline-block;
+    margin: 0 4px;
+}
+
+.btn-edit {
+    background: #0079c2;
+    color: white;
+}
+
+.btn-edit:hover {
+    background: #0066a6;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #c82333;
+}
+
+/* Статус */
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    white-space: nowrap;
+    font-weight: 500;
+}
+
+.status-active {
+    background: #d4edda;
+    color: #155724;
+}
+
+.status-inactive {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+/* Кнопка добавления */
+.btn-add {
+    background: #0079c2;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-add:hover {
+    background: #005f9e;
+    transform: translateY(-1px);
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #0079c2;
+}
+
+/* Форма виджета */
+.form-container {
+    display: none;
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    border: 1px solid #e2e8f0;
+}
+
+.form-container.active {
+    display: block;
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.form-header h2 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.close-form {
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #888;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Редактор */
+.editor-toolbar {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    flex-wrap: wrap;
+}
+
+.editor-toolbar button {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 6px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.wysiwyg-editor {
+    border: 1px solid #ddd;
+    border-top: none;
+    padding: 12px;
+    min-height: 150px;
+    background: white;
+    border-radius: 0 0 4px 4px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-save {
+    background: #0079c2;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn-cancel {
+    background: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 10px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Мультивыбор филиалов */
+.multiselect {
+    position: relative;
+    width: 100%;
+}
+
+.select-box {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px 12px;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+}
+
+.selected-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.selected-tag {
+    background: #0079c2;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.remove-tag {
+    cursor: pointer;
+    font-weight: bold;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.placeholder {
+    color: #999;
+    font-size: 14px;
+}
+
+.dropdown {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 5px;
+    z-index: 1000;
+    max-height: 250px;
+    overflow-y: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dropdown.active {
+    display: block;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    border-bottom: 1px solid #eee;
+    outline: none;
+    font-size: 14px;
+}
+
+.options-list {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.option:hover {
+    background: #f0f7ff;
+}
+
+.option input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.hidden-file-input {
+    display: none;
+}
+
+/* ВИДЖЕТЫ НА ГЛАВНОЙ СТРАНИЦЕ */
+/* Стили для обычных виджетов */
+.widget {
+    background: white;
+    border: 1px solid #cccccc;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 100%;
+    height: 250px;
+}
+
+.widget:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.widget-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 15px;
+}
+
+.widget-content img {
+    width: 100%;
+    height: auto;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Стили для ссылок-виджетов */
+.widget-link {
+    text-decoration: none;
+    display: block;
+}
